@@ -1,0 +1,8 @@
+Python
+Pandas
+Numpy
+Matplotlib
+Dense
+Sequential
+Relu
+pickle
